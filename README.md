@@ -8,7 +8,7 @@ Three prompts. You copy them one at a time, and you approve the plan before anyt
 
 ## The story
 
-My professor teaches a DevOps course that is mostly theory. The content was strong, but the slides carried a lot of text. He also walks around the class while he explains, so he cannot stay next to the laptop and click.
+My professor teaches a DevOps course that is mostly theory. The content was strong, and I wanted to see what design could add to it. He also walks around the class while he explains, so he cannot stay next to the laptop and click.
 
 I study Information Technology and I want to work in UX. So I treated his lecture like a design problem. Who uses these slides? Where does he stand? What does the student need to see first?
 
