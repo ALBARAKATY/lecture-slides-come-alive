@@ -8,11 +8,9 @@ Three prompts. You copy them one at a time, and you approve the plan before anyt
 
 ## The story
 
-My professor teaches a DevOps course that is mostly theory. The content was strong, and I wanted to see what design could add to it. He also walks around the class while he explains, so he cannot stay next to the laptop and click.
+Dr. Ahmed Alrehaili teaches a DevOps course that is mostly theory. The content was strong, and I wanted to see what design could add to it. He also walks around the class while he explains, so he cannot stay next to the laptop and click.
 
 I study Information Technology and I want to work in UX. So I treated his lecture like a design problem. Who uses these slides? Where does he stand? What does the student need to see first?
-
-He liked the result and asked for the slides.
 
 ![One press fills the slide in under two seconds, then a true or false page with two presses](images/one-press.gif)
 
@@ -125,7 +123,7 @@ If there is something you could not check, tell me clearly.
 
 ## Do not skip Prompt 3
 
-In my first version, 40 of the 152 phrases on the slides were not my professor's words. The AI had changed them or added them. The slides looked good, so it was easy to miss. The review found them. In the final version, all 184 lecture phrases match the original.
+In my first version, 40 of the 152 phrases on the slides were not Dr. Alrehaili's words. The AI had changed them or added them. The slides looked good, so it was easy to miss. The review found them. In the final version, all 184 lecture phrases match the original.
 
 ![The three prompts: plan, build, review](images/4-three-prompts.png)
 
@@ -153,12 +151,12 @@ The prompts are the start. These small messages, sent later in the same chat, ma
 
 - **Drawing plus few words.** People learn better from words and pictures together than from words alone. Extra material on the slide makes learning harder. See [Richard Mayer's principles for multimedia instruction](https://www.unh.edu/teaching-learning-resource-hub/sites/default/files/media/2023-06/itow-research-based-principles-for-designing-multimedia-instruction-mayer.pdf).
 - **Questions after each part.** Taking a test on the material helps people remember it later. See [Roediger and Karpicke, 2006](https://pubmed.ncbi.nlm.nih.gov/16507066/).
-- **One press.** This one is not from a paper. It came from watching how my professor teaches.
+- **One press.** This one is not from a paper. It came from watching how Dr. Alrehaili teaches.
 
 ## Good to know
 
 - These prompts are the clean version of a long conversation. Your first result will not be perfect. Keep talking to the AI.
-- I did not measure students' results. I can only say that my professor liked the slides and asked for them.
+- I did not measure students' results.
 - If the slides are not yours, ask the owner before you change or share them.
 
 ## Credits
