@@ -165,7 +165,7 @@ Made by **Ibrahim AL-barakaty**, IT student at the Islamic University of Madinah
 
 The original DevOps lecture slides are by **Ahmed Alrehaili, PhD**. I downloaded them from his website, [ahmedalrehaili.com](https://ahmedalrehaili.com/), and redesigned them with his permission.
 
-My sincere thanks to Dr. Alrehaili for giving me this opportunity. It let me test my skills and improve them.
+All my thanks go to Dr. Alrehaili for giving me this opportunity. It let me test my skills and improve them.
 
 ## License
 
@@ -173,4 +173,4 @@ The text and prompts on this page are licensed under [CC BY 4.0](https://creativ
 
 If you share or republish them, changed or not, you must credit **Ibrahim AL-barakaty** and link to this page. If they helped you, a mention is always welcome.
 
-The DevOps lecture content in the pictures belongs to **Ahmed Alrehaili, PhD** and is not part of this license. It is shown here with his permission, so please do not reuse it.
+The DevOps lecture content in the pictures belongs to **Ahmed Alrehaili, PhD** and is not part of this license, so please do not reuse it.
