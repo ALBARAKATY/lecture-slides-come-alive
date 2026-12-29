@@ -165,10 +165,12 @@ The prompts are the start. These small messages, sent later in the same chat, ma
 
 Made by **Ibrahim AL-barakaty**, IT student at the Islamic University of Madinah. Find me on [LinkedIn](https://www.linkedin.com/in/ibrahim-al-barakaty).
 
+The original DevOps lecture slides are by **Ahmed Alrehaili, PhD**. I downloaded them from his website: [ahmedalrehaili.com](https://ahmedalrehaili.com/).
+
 ## License
 
 The text and prompts on this page are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Use them freely to make your own slides.
 
 If you share or republish them, changed or not, you must credit **Ibrahim AL-barakaty** and link to this page. If they helped you, a mention is always welcome.
 
-The lecture content in the pictures belongs to my professor and is not part of this license. It is shown here with his permission, so please do not reuse it.
+The DevOps lecture content in the pictures belongs to **Ahmed Alrehaili, PhD** and is not part of this license. It is shown here with his permission, so please do not reuse it.
