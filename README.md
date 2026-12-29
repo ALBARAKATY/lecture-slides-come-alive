@@ -163,7 +163,9 @@ The prompts are the start. These small messages, sent later in the same chat, ma
 
 Made by **Ibrahim AL-barakaty**, IT student at the Islamic University of Madinah. Find me on [LinkedIn](https://www.linkedin.com/in/ibrahim-al-barakaty).
 
-The original DevOps lecture slides are by **Ahmed Alrehaili, PhD**. I downloaded them from his website: [ahmedalrehaili.com](https://ahmedalrehaili.com/).
+The original DevOps lecture slides are by **Ahmed Alrehaili, PhD**. I downloaded them from his website, [ahmedalrehaili.com](https://ahmedalrehaili.com/), and redesigned them with his permission.
+
+My sincere thanks to Dr. Alrehaili for giving me this opportunity. It let me test my skills and improve them.
 
 ## License
 
