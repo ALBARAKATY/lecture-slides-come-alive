@@ -4,6 +4,8 @@
 
 Three prompts. You copy them one at a time, and you approve the plan before anything is built.
 
+![On a design canvas, a slide with 113 words turns into one drawing: two joined circles, Dev and Ops](images/0-cover.gif)
+
 ![Before and after: a slide full of text becomes one definition, one drawing and six short cards](images/1-before-after.png)
 
 ## The story
@@ -166,6 +168,14 @@ Made by **Ibrahim AL-barakaty**, IT student at the Islamic University of Madinah
 The original DevOps lecture slides are by **Ahmed Alrehaili, PhD**. I downloaded them from his website, [ahmedalrehaili.com](https://ahmedalrehaili.com/), and redesigned them with his permission.
 
 All my thanks go to Dr. Alrehaili for giving me this opportunity. It let me test my skills and improve them.
+
+## My other files
+
+- [AL_BARAKATY Slides](https://github.com/ALBARAKATY/al-barakaty-slides): one frame for every deck.
+- [Study Slides](https://github.com/ALBARAKATY/study-slides): slides that test your memory.
+- [Slide Motion](https://github.com/ALBARAKATY/slide-motion): 13 movements, each with a meaning.
+
+See all my work on [my portfolio](https://albarakaty.github.io).
 
 ## License
 
